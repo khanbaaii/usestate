@@ -1,0 +1,28 @@
+*{
+  margin: 0px;
+}
+button{
+  padding: 15px 30px;
+  font-size: large;
+  background-color: black;
+  color: floralwhite;
+  margin: 15px;
+  margin-left: 20px;
+  border: none;
+  border-radius: 5px;
+}
+h1{
+  background-color: maroon;
+  color: floralwhite;
+  width: fit-content;
+  padding: 40px 120px ;
+  font-size: 100px;
+  margin-left: 20px;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+
+
+
+export default App
